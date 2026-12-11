@@ -13,8 +13,8 @@ We welcome contributions to MCP Watchtower! Please review these guidelines befor
 
 ### Setup
 ```bash
-git clone https://github.com/surajjaiswal/mcp-watchtower.git
-cd mcp-watchtower
+git clone https://github.com/srj7042/Mcp-Watchtower.git
+cd Mcp-Watchtower
 npm install
 ```
 
